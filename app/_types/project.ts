@@ -2,9 +2,8 @@ import type { IconName } from "@/app/_constants/icons";
 import type { STACK } from "@/app/_constants/stack";
 
 export type FeaturedCategory =
-  | "Web3 Backend & Infrastructure"
-  | "Web3 Architecture & Coordination"
-  | "Smart Contract Patterns & Testing"
+  | "Full-Stack Web3 dApps"
+  | "Web3 Backend"
   | "Full-Stack Web2";
 
 export type Project = {

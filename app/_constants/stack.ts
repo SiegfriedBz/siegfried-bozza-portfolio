@@ -1,15 +1,20 @@
 /**
  * Declaration order is the display order on cards, project pages and About: the core stack
- * first (CORE_STACK in site-metadata.ts), then what a project is about, then libraries, then
- * testing.
+ * first (the app side and the wallet side, as in CORE_STACK in site-metadata.ts, then the
+ * contract side), then what a project is about, then libraries, then testing.
  */
 export enum STACK {
   // core stack
+  REACT = "REACT",
   NEXT = "NEXT",
   TYPESCRIPT = "TYPESCRIPT",
-  NODE = "NODE",
+  WAGMI = "WAGMI",
+  VIEM = "VIEM",
   SOLIDITY = "SOLIDITY",
   FOUNDRY = "FOUNDRY",
+  TANSTACK_QUERY = "TANSTACK_QUERY",
+  TANSTACK_TABLE = "TANSTACK_TABLE",
+  NODE = "NODE",
   // protocols, agents and platforms
   CHAINLINK = "CHAINLINK",
   ORIGINTRAIL = "ORIGINTRAIL",
@@ -19,8 +24,6 @@ export enum STACK {
   STRIPE = "STRIPE",
   // web3 libraries and infrastructure
   OPEN_ZEPPELIN = "OPEN_ZEPPELIN",
-  VIEM = "VIEM",
-  WAGMI = "WAGMI",
   REOWN = "REOWN",
   RAINBOW_KIT = "RAINBOW_KIT",
   IPFS = "IPFS",
@@ -37,9 +40,6 @@ export enum STACK {
   UPSTASH = "UPSTASH",
   MONGODB = "MONGODB",
   // frontend
-  REACT = "REACT",
-  TANSTACK_QUERY = "TANSTACK_QUERY",
-  TANSTACK_TABLE = "TANSTACK_TABLE",
   RHF = "RHF",
   ZOD = "ZOD",
   NUQS = "NUQS",

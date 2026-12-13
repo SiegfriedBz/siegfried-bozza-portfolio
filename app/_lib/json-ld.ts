@@ -28,9 +28,11 @@ export const WEBSITE_ID = `${base}/#website`;
 /** Curated topics (not the meta keywords, which include the name and "remote"). */
 const KNOWS_ABOUT = [
   ...CORE_STACK,
+  "Node.js",
+  "Solidity",
+  "Foundry",
   "Smart contracts",
   "Chainlink",
-  "viem",
   "Event-driven architecture",
   "CQRS",
   "Decentralized science (DeSci)",
