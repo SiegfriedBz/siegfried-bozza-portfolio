@@ -178,7 +178,7 @@ The testnet changed mid-project. After Sepolia's Glamsterdam upgrade, a first tr
   videos: [],
 
   featured: {
-    category: "Web3 Backend & Infrastructure",
+    category: "Web3 Backend",
     subtitle: "Sepolia · Node.js",
     summary:
       "A custody backend slice: HD wallets, an append-only ETH ledger and signed EIP-1559 withdrawals, with an HTTP layer that never receives the mnemonic.",

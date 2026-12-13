@@ -13,7 +13,7 @@ import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 
 /** Tech named on a card; the full list (with logos) lives on the project page. */
-const MAX_CHIPS = 6;
+const MAX_CHIPS = 7;
 
 type Props = ComponentProps<typeof Card> & {
   project: Project;
