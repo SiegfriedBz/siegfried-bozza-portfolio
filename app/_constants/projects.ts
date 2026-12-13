@@ -303,7 +303,7 @@ const ALL_PROJECTS: Project[] = [
     description: {
       short:
         "Prediction market on Ethereum Sepolia: Solidity pools with Chainlink Price Feeds, Automation and VRF, where an Automation upkeep resolves each round, and a Next.js UI whose toasts and table refreshes are driven by contract events (wagmi, Alchemy WebSockets). A proof of concept; see Known limitations.",
-      meta: "Solidity prediction pools on Ethereum Sepolia with Chainlink Price Feeds, Automation and VRF; an Automation upkeep resolves each round. Known payout bug.",
+      meta: "Solidity prediction pools on Ethereum Sepolia with Chainlink Price Feeds, Automation and VRF; an Automation upkeep resolves each round. A proof of concept.",
       problem:
         "Prediction markets only stay interesting when settlement is credibly neutral. Operator-settled designs ask you to trust whoever calls resolve and picks the price. Permissionless on-chain designs still need something to trigger resolution at the deadline: if only winners call it, timing becomes gameable; if a single bot runs it, trust shifts to that operator. Random rewards driven by block metadata or admin-picked tokenIds are easy to bias or predict.",
       solution:
@@ -748,7 +748,7 @@ const ALL_PROJECTS: Project[] = [
     description: {
       short:
         "Full-stack auction case study (Next.js, TypeScript, Supabase): URL-driven filters, sorting and pagination (nuqs) with Suspense and skeleton loaders, Postgres triggers that track the highest bid, per-user Realtime notifications, and Stripe in test mode. A learning build; see Known limitations.",
-      meta: "Next.js, TypeScript and Supabase auctions: triggers track the top bid, Realtime notifies each user, an Edge Function closes them. Known bid-integrity gaps.",
+      meta: "Next.js, TypeScript and Supabase auctions: triggers track the top bid, Realtime notifies each user, an Edge Function closes them. A learning build.",
       problem:
         "Auction platforms need bidding, automatic closure at the deadline, notifications to the people involved, and payment settlement without exposing privileged database access to the browser.",
       solution:
