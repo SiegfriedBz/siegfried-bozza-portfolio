@@ -940,10 +940,10 @@ const ALL_PROJECTS: Project[] = [
 const DISPLAY_ORDER = [
   "labstrail",
   "bioverify",
+  "wallet-watcher",
   "forge",
   "bet2gether",
   "gavl",
-  "wallet-watcher",
 ];
 
 /** Every project, in display order, without the links to articles held back in production. */

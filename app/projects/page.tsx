@@ -6,7 +6,7 @@ import { Projects } from "../_components/projects";
 
 const PROJECTS_TITLE = `Projects | ${SITE_NAME}`;
 const PROJECTS_DESCRIPTION =
-  "Personal dApps on testnets: LabsTrail (DeSci), BioVerify (agentic peer review), Forge, Bet2Gether. Plus GavL, an auction app, and Wallet Watcher (custody).";
+  "Personal projects on testnets: LabsTrail (DeSci), BioVerify (agentic peer review), Wallet Watcher (custody), Forge, Bet2Gether. Plus GavL, an auction app.";
 
 export const metadata: Metadata = {
   title: PROJECTS_TITLE,

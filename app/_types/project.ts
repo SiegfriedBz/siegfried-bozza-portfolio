@@ -3,8 +3,8 @@ import type { STACK } from "@/app/_constants/stack";
 
 export type FeaturedCategory =
   | "Full-Stack Web3 dApps"
-  | "Full-Stack Web2"
-  | "Web3 Backend";
+  | "Web3 Backend"
+  | "Full-Stack Web2";
 
 export type Project = {
   slug: string;

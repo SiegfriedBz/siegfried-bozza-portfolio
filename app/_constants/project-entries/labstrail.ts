@@ -24,6 +24,7 @@ export const labstrailProject: Project = {
   description: {
     short:
       "Open ratings for life-science papers, under construction: a Next.js dApp where submitters sign with EIP-712 from their own wallet, evidence on the OriginTrail DKG, scores on Base Sepolia, and every write safe to retry. The wallet's code loads only when a visitor uses it; Lighthouse mobile went from 67–74 to 92–97.",
+    meta: "Open ratings for life-science papers, on testnets: a Next.js dApp with EIP-712 submissions, evidence on the OriginTrail DKG and scores on Base Sepolia.",
     problem:
       "Trust in a scientific paper is mostly inferred from the journal it appeared in, and the reviews behind that judgement are rarely public. Reporting guidelines such as CONSORT and ARRIVE list what a paper must state for others to repeat the work, yet compliance is rarely checked in the open. In a 2016 Nature survey of more than 1,500 researchers, more than 70% had tried and failed to reproduce another scientist's experiments.",
     solution:

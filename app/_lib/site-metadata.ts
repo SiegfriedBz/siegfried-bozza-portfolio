@@ -59,7 +59,7 @@ export const SITE_DESCRIPTION_SHORT =
 
 /** Richer copy for Open Graph / Twitter. */
 export const SITE_DESCRIPTION_LONG =
-  "Full-Stack Web3 Engineer, in software since 2022, now on a B2B SaaS at Prismo.io (Next.js, TypeScript, Supabase). Personal dApps, on testnets: LabsTrail (open paper ratings on the OriginTrail DKG; Next.js, wagmi, Reown AppKit, EIP-712, Solidity, Inngest, Gemini), BioVerify (agentic DeSci peer review; Next.js, TanStack Query and Table, Solidity, Chainlink VRF, LangGraph), Forge (ERC-1155 crafting; Next.js, wagmi, TanStack Query, Solidity, Foundry) and Bet2Gether (prediction market; Next.js, wagmi, Solidity, Chainlink). Also GavL, an auction app (Next.js, TypeScript, Supabase, Stripe), and Wallet Watcher, a custody backend slice (Node.js, TypeScript, viem, Hono, SQLite). Open to full-time remote or relocation (Asia-Pacific first).";
+  "Full-Stack Web3 Engineer, in software since 2022, now on a B2B SaaS at Prismo.io (Next.js, TypeScript, Supabase). Personal Web3 projects, on testnets: LabsTrail (open paper ratings on the OriginTrail DKG; Next.js, wagmi, Reown AppKit, EIP-712, Solidity, Inngest, Gemini), BioVerify (agentic DeSci peer review; Next.js, TanStack Query and Table, Solidity, Chainlink VRF, LangGraph), Wallet Watcher (a custody backend slice; Node.js, TypeScript, viem, Hono, SQLite), Forge (ERC-1155 crafting; Next.js, wagmi, TanStack Query, Solidity, Foundry) and Bet2Gether (prediction market; Next.js, wagmi, Solidity, Chainlink). Also GavL, an auction app (Next.js, TypeScript, Supabase, Stripe). Open to full-time remote or relocation (Asia-Pacific first).";
 
 export const DEFAULT_KEYWORDS = [
   "Siegfried Bozza",
