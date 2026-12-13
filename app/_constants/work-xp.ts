@@ -33,7 +33,7 @@ export const WORK_EXPERIENCE: WorkExperienceEntry[] = [
   },
   {
     id: 2,
-    company: "Independent study & open source",
+    company: "Independent study",
     location: "France / Vietnam / Indonesia",
     position: "Full-Stack & Web3 Development",
     from: "07/2023",
@@ -41,7 +41,6 @@ export const WORK_EXPERIENCE: WorkExperienceEntry[] = [
     section: "software",
     description: [
       "Studied full-stack and Web3 development while travelling, building my own **React**, **Next.js** and **TypeScript** projects with **Tailwind CSS**, **shadcn/ui**, **MongoDB** and **Jest** tests.",
-      "Contributed front-end features to [DeXter-on-Radix](https://github.com/DeXter-on-Radix/website), an open-source order-book DEX.",
     ],
   },
   {
