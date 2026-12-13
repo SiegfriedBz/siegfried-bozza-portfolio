@@ -235,7 +235,7 @@ const bioVerifyProject: Project = {
     category: "Full-Stack Web3 dApps",
     subtitle: "Base & Ethereum Sepolia",
     summary:
-      "A case study in treating scientific peer review as a **coordination game**: authors stake ETH, an AI agent screens for plagiarism, Chainlink VRF picks reviewers who sign their reviews, Gemini or a senior reviewer sets the verdict, and an agent settles it on-chain, with research artifacts pinned to IPFS.",
+      "A case study in treating scientific peer review as a **coordination game**: authors stake ETH, an AI agent screens for plagiarism, Chainlink VRF picks reviewers who sign their reviews, Gemini or a senior reviewer sets the verdict, and an agent settles rewards and slashes on-chain, with pull-style claims for reviewers and research artifacts pinned to IPFS.",
     bullets: [
       "**Event-driven UI:** **TanStack Query** caches server queries and invalidates on `NewPublicationStatus` WSS events; the `/publications` data grid (**TanStack Table**) keeps filters and pagination in the URL with **nuqs**; reviewers submit **EIP-712**-signed verdicts through the frontend.",
       "**Getter-light contract, projected reads:** **BioVerifyV3** emits events instead of exposing most view getters; **Alchemy Notify** delivers logs to an **HMAC-SHA256**-verified webhook that projects into **Neon Postgres** with optimistic concurrency, and the frontend reads product state from that projection.",
