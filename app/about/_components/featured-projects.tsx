@@ -7,10 +7,9 @@ import { PROJECTS } from "@/app/_constants/projects";
 import type { FeaturedCategory, Project } from "@/app/_types/project";
 
 const CATEGORY_ORDER: FeaturedCategory[] = [
-  "Web3 Backend & Infrastructure",
-  "Web3 Architecture & Coordination",
-  "Smart Contract Patterns & Testing",
+  "Full-Stack Web3 dApps",
   "Full-Stack Web2",
+  "Web3 Backend",
 ];
 
 const groupFeaturedProjects = () => {

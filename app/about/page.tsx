@@ -32,7 +32,7 @@ import { SelfIntro } from "./_components/self-intro";
 import { WorkXP } from "./_components/work-xp";
 
 const ABOUT_TITLE = `About ${SITE_NAME} | ${ROLE}`;
-const ABOUT_DESCRIPTION = `${ROLE}, in software since 2022: Next.js, TypeScript and Supabase at Prismo.io, Solidity and Foundry on testnets. Open to relocation or remote.`;
+const ABOUT_DESCRIPTION = `${ROLE}, in software since 2022: Next.js, TypeScript and Supabase at Prismo.io; wagmi and Solidity dApps on testnets. Remote or relocation.`;
 
 export const metadata: Metadata = {
   title: ABOUT_TITLE,

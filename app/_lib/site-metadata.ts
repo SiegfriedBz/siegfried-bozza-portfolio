@@ -11,31 +11,36 @@ export const SITE_NAME = "Siegfried Bozza";
 export const ROLE = "Full-Stack Web3 Engineer";
 
 export const PITCH =
-  "On my own time I build Web3 projects end to end on testnets: Solidity contracts tested with Foundry, contract events projected into Postgres, AI-agent workflows that settle on-chain, and the dApps on top.";
+  "On my own time I build dApps on Ethereum and Base testnets: wallet connection (wagmi, viem, Reown AppKit, RainbowKit), EIP-712 signing, event-driven UIs on TanStack Query, and Foundry-tested Solidity contracts.";
 
 /** The day job, before the pitch in the hero (the CV summary opens the same way). */
 export const DAY_JOB =
   "In software since 2022, now a full-stack engineer at Prismo.io, a B2B SaaS built with Next.js, TypeScript and Supabase.";
 
-/** The About header's stack after the role: the app side and the chain side. */
-export const HEADLINE_STACK = "Next.js, TypeScript & Solidity";
+/** The About header's stack after the role: the app side, then the wallet side (the CV subtitle says the same). */
+export const HEADLINE_STACK =
+  "React, Next.js, TypeScript, TanStack, wagmi & viem";
 
-/** Also the first group of the STACK enum (app/_constants/stack.ts), in the same order. */
+/**
+ * The hero chips, the same list as the CV subtitle. The STACK enum (app/_constants/stack.ts)
+ * opens with the same technologies, then the contract side.
+ */
 export const CORE_STACK = [
+  "React",
   "Next.js",
   "TypeScript",
-  "Node.js",
-  "Solidity",
-  "Foundry",
+  "TanStack",
+  "wagmi",
+  "viem",
 ];
 
 export const AVAILABILITY = {
-  headline: "Open to relocation or full-time remote",
+  headline: "Open to full-time remote or relocation",
   detail:
-    "Based in France (CET). I'd happily move for the right full-time role, Asia-Pacific most of all. Remote works for me too, and I'm flexible with time zones.",
+    "Based in France (CET). Remote works for me, and I'm flexible with time zones. I'd also happily move for the right full-time role, Asia-Pacific most of all.",
   /** Short forms for the About header. */
-  label: "Open to relocation",
-  location: "France (CET) · APAC preferred · or remote",
+  label: "Open to remote or relocation",
+  location: "France (CET) · remote · or relocation (APAC preferred)",
 };
 
 /**
@@ -44,30 +49,34 @@ export const AVAILABILITY = {
  * Keep it factual and current.
  */
 export const PERSON_SUMMARY =
-  "I'm Siegfried Bozza, a Full-Stack Web3 Engineer. I spent fifteen years in molecular-biology research and environmental engineering in France, Canada and Switzerland, then moved to software in 2022, starting at Renuo AG in Zurich. From mid-2023 to mid-2024 I studied full-stack and Web3 development while travelling, partly in Vietnam and Indonesia. Since 2024 I've been a full-stack engineer at Prismo.io, a B2B SaaS built with Next.js, TypeScript and Supabase. On my own time I build Web3 projects on testnets in TypeScript and Solidity, from the contracts to the backend and the app. Two of them, LabsTrail and BioVerify, are decentralized-science (DeSci) apps. I'd relocate for the right full-time role, ideally in Asia-Pacific, and I'm also open to remote work.";
+  "I'm Siegfried Bozza, a Full-Stack Web3 Engineer. I spent fifteen years in molecular-biology research and environmental engineering in France, Canada and Switzerland, then moved to software in 2022, starting at Renuo AG in Zurich. From mid-2023 to mid-2024 I studied full-stack and Web3 development while travelling, partly in Vietnam and Indonesia. Since 2024 I've been a full-stack engineer at Prismo.io, a B2B SaaS built with Next.js, TypeScript and Supabase. On my own time I build dApps on Ethereum and Base testnets in TypeScript and Solidity, from the wallet connection and the event-driven UI to the contracts and the backend. Two of them, LabsTrail and BioVerify, are decentralized-science (DeSci) apps. I'm looking for a full-time frontend or full-stack role on a Web3 team, remote or in Asia-Pacific.";
 
 export const DEFAULT_TITLE = `${SITE_NAME} | ${ROLE}`;
 
 /** SERP-friendly (≤160 chars). */
 export const SITE_DESCRIPTION_SHORT =
-  "Full-Stack Web3 Engineer (Next.js, TypeScript, Solidity, Foundry), in software since 2022, Web3 projects on testnets. Relocation (APAC preferred) or remote.";
+  "Full-Stack Web3 Engineer (React, Next.js, TypeScript, wagmi, viem, Solidity), in software since 2022, dApps on testnets. Remote or relocation (APAC preferred).";
 
 /** Richer copy for Open Graph / Twitter. */
 export const SITE_DESCRIPTION_LONG =
-  "Full-Stack Web3 Engineer, in software since 2022, now on a B2B SaaS at Prismo.io (Next.js, TypeScript, Supabase). Personal Web3 projects, on testnets: LabsTrail (open paper ratings on the OriginTrail DKG; Solidity, Foundry, Inngest, Gemini), Wallet Watcher (a custody backend slice; Node.js, TypeScript, viem, Hono, SQLite), BioVerify (agentic DeSci peer review; Solidity, Foundry, Chainlink VRF, LangGraph, Inngest), Bet2Gether (prediction market; Solidity, Foundry, Chainlink) and Forge (ERC-1155 crafting; Solidity, Foundry). Also GavL, an auction app (Next.js, TypeScript, Supabase, Stripe). Open to relocation (Asia-Pacific first) or full-time remote.";
+  "Full-Stack Web3 Engineer, in software since 2022, now on a B2B SaaS at Prismo.io (Next.js, TypeScript, Supabase). Personal dApps, on testnets: LabsTrail (open paper ratings on the OriginTrail DKG; Next.js, wagmi, Reown AppKit, EIP-712, Solidity, Inngest, Gemini), BioVerify (agentic DeSci peer review; Next.js, TanStack Query and Table, Solidity, Chainlink VRF, LangGraph), Forge (ERC-1155 crafting; Next.js, wagmi, TanStack Query, Solidity, Foundry) and Bet2Gether (prediction market; Next.js, wagmi, Solidity, Chainlink). Also GavL, an auction app (Next.js, TypeScript, Supabase, Stripe), and Wallet Watcher, a custody backend slice (Node.js, TypeScript, viem, Hono, SQLite). Open to full-time remote or relocation (Asia-Pacific first).";
 
 export const DEFAULT_KEYWORDS = [
   "Siegfried Bozza",
   "Full-Stack Web3 Engineer",
-  "Web3 backend engineer",
+  "Web3 frontend engineer",
+  "React",
   "Next.js",
   "TypeScript",
+  "TanStack Query",
+  "wagmi",
+  "viem",
+  "Reown AppKit",
+  "EIP-712",
+  "dApp",
   "Node.js",
   "Solidity",
   "Foundry",
-  "React",
-  "viem",
-  "wagmi",
   "Chainlink",
   "custody backend",
   "HD wallets",
@@ -104,7 +113,7 @@ export const DEFAULT_OG_IMAGES = [
  * Date the static pages' content last changed: sitemap lastModified for the static and
  * project pages, and the About page's JSON-LD dateModified. Update with content changes.
  */
-export const SITE_LAST_UPDATED = "2026-11-02";
+export const SITE_LAST_UPDATED = "2026-12-13";
 
 /** Meta description that fits search snippets: cut at a word boundary, never mid-word. */
 export const toMetaDescription = (text: string, max = 155) => {

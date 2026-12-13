@@ -36,7 +36,7 @@ const bioVerifyProject: Project = {
 
   description: {
     short:
-      "DeSci peer-review case study on Base Sepolia and Ethereum Sepolia: Next.js + TypeScript + Solidity + Chainlink + LangGraph + Inngest.",
+      "DeSci peer-review case study on Base Sepolia and Ethereum Sepolia: a Next.js front end whose publications grid keeps filters and pagination in the URL (TanStack Table, nuqs) and refreshes on contract events (TanStack Query), over Solidity, Chainlink VRF and LangGraph agents.",
     meta: "DeSci peer review on Base Sepolia and Ethereum Sepolia: Solidity, Chainlink VRF, a LangGraph review agent, Inngest and a Next.js and TypeScript front end.",
     problem:
       "Published papers often point to mutable URLs (data can change or disappear after publication). Reviewer selection is opaque, incentives for reviewers and publishers are weak, and the reproducibility crisis has eroded trust in research findings.",
@@ -232,11 +232,12 @@ const bioVerifyProject: Project = {
   ],
 
   featured: {
-    category: "Web3 Architecture & Coordination",
+    category: "Full-Stack Web3 dApps",
     subtitle: "Base & Ethereum Sepolia",
     summary:
       "A case study in treating scientific peer review as a **coordination game**: authors stake ETH, an AI agent screens for plagiarism, Chainlink VRF picks reviewers who sign their reviews, Gemini or a senior reviewer sets the verdict, and an agent settles it on-chain, with research artifacts pinned to IPFS.",
     bullets: [
+      "**Event-driven UI:** **TanStack Query** caches server queries and invalidates on `NewPublicationStatus` WSS events; the `/publications` data grid (**TanStack Table**) keeps filters and pagination in the URL with **nuqs**; reviewers submit **EIP-712**-signed verdicts through the frontend.",
       "**Getter-light contract, projected reads:** **BioVerifyV3** emits events instead of exposing most view getters; **Alchemy Notify** delivers logs to an **HMAC-SHA256**-verified webhook that projects into **Neon Postgres** with optimistic concurrency, and the frontend reads product state from that projection.",
       "**Dual-agent pipeline:** a **Submission Agent** fetches the IPFS manifest and runs a neural search via **Exa AI** for plagiarism screening; a **Review Agent** manages multi-day human-in-the-loop peer review, with **LangGraph** checkpointers carrying the pause across serverless cold starts and **Inngest** retrying the agent runs that chain events start.",
       "**VRF reviewer selection:** after screening passes, **Chainlink VRF** draws peer reviewers from the staked pool, so the draw can be checked on-chain, as long as the coordinator is Chainlink's. The agent key settles every outcome and also owns the contract, so it could swap the coordinator (listed under limitations).",
@@ -301,7 +302,7 @@ const ALL_PROJECTS: Project[] = [
     },
     description: {
       short:
-        "Solidity prediction pools with Chainlink Price Feeds, Automation, and VRF; rounds go from Active to Resolved on an Automation upkeep, on Ethereum Sepolia (Next.js + TypeScript + wagmi + Tenderly). Has a known payout bug, listed under Known limitations.",
+        "Prediction market on Ethereum Sepolia: Solidity pools with Chainlink Price Feeds, Automation and VRF, where an Automation upkeep resolves each round, and a Next.js UI whose toasts and table refreshes are driven by contract events (wagmi, Alchemy WebSockets). A proof of concept; see Known limitations.",
       meta: "Solidity prediction pools on Ethereum Sepolia with Chainlink Price Feeds, Automation and VRF; an Automation upkeep resolves each round. Known payout bug.",
       problem:
         "Prediction markets only stay interesting when settlement is credibly neutral. Operator-settled designs ask you to trust whoever calls resolve and picks the price. Permissionless on-chain designs still need something to trigger resolution at the deadline: if only winners call it, timing becomes gameable; if a single bot runs it, trust shifts to that operator. Random rewards driven by block metadata or admin-picked tokenIds are easy to bias or predict.",
@@ -485,13 +486,14 @@ const ALL_PROJECTS: Project[] = [
     ],
 
     featured: {
-      category: "Web3 Architecture & Coordination",
+      category: "Full-Stack Web3 dApps",
       subtitle: "Ethereum Sepolia",
       summary:
         "A proof-of-concept prediction market on Ethereum Sepolia: Chainlink Automation triggers resolution, Chainlink Price Feeds supply the price, and VRF picks ERC-1155 reward ids. The deployed contract has a known payout bug and an oracle-timing weakness, both documented under Known limitations.",
       bullets: [
         "**Automation-driven resolution:** **Chainlink Automation** calls **performUpkeep** so eligible rounds move without a human operator clicking resolve.",
         "**Oracle inputs:** **Chainlink Price Feeds** for settlement prices and **Chainlink VRF v2.5** for unpredictable **ERC-1155** reward ids.",
+        "**Event-driven UI:** toasts and table refreshes are driven by contract events over **Alchemy WebSockets** and **wagmi** listeners, with selective refetching instead of polling.",
       ],
     },
 
@@ -534,7 +536,7 @@ const ALL_PROJECTS: Project[] = [
     },
     description: {
       short:
-        "ERC-1155 crafting case study on Ethereum Sepolia: burn-then-mint for composites in one call, a rules contract that owns the token ledger, and 38 Foundry tests (Next.js + TypeScript + wagmi).",
+        "ERC-1155 crafting case study on Ethereum Sepolia: burn-then-mint for composites in one call, a rules contract that owns the token ledger, 38 Foundry tests, and a Next.js UI that invalidates TanStack Query keys on contract events instead of polling (wagmi, Alchemy WebSockets).",
       meta: "ERC-1155 crafting on Ethereum Sepolia: composites burn their parts and mint in one call, a rules contract owns the token ledger, and 38 Foundry tests.",
       problem:
         "ERC-1155 crafting loops need supply rules users cannot route around: inputs burned and outputs minted together, and no way to mint or burn outside the recipes.",
@@ -698,7 +700,7 @@ const ALL_PROJECTS: Project[] = [
     ],
 
     featured: {
-      category: "Smart Contract Patterns & Testing",
+      category: "Full-Stack Web3 dApps",
       subtitle: "Sepolia",
       summary:
         "An experiment in ERC-1155 crafting rules: the ledger (FToken) handles balances while the rules contract (Forge) encodes recipes, cooldowns, and burn-then-mint in one call, with 38 Foundry tests.",
@@ -706,6 +708,7 @@ const ALL_PROJECTS: Project[] = [
         "**Atomic forging:** Composite tokens (IDs 3–6) are created by burning their inputs and minting the result in a single transaction (**burnBatch** + **mint**), one wallet confirmation.",
         "**Factory-owned ledger:** **Forge** deploys **FToken** (ERC-1155) in its constructor and is its immutable owner, so users cannot mint or burn outside the recipes and ownership can never change.",
         "**Foundry tests:** 38 unit tests through the real deploy script, asserting exact custom errors and events; contracts verified on Etherscan.",
+        "**Event-driven UI:** mint, burn, forge and trade events over **Alchemy WebSockets** invalidate the **TanStack Query** balance queries for the token IDs the event touched, instead of polling.",
       ],
     },
 
@@ -744,7 +747,7 @@ const ALL_PROJECTS: Project[] = [
 
     description: {
       short:
-        "Full-stack auction case study: Postgres triggers that track the highest bid and send per-user Realtime notifications, RLS, a scheduled Edge Function that closes auctions, and Stripe in test mode (Next.js, TypeScript, Supabase). Known bid-integrity gaps, listed under Known limitations.",
+        "Full-stack auction case study (Next.js, TypeScript, Supabase): URL-driven filters, sorting and pagination (nuqs) with Suspense and skeleton loaders, Postgres triggers that track the highest bid, per-user Realtime notifications, and Stripe in test mode. A learning build; see Known limitations.",
       meta: "Next.js, TypeScript and Supabase auctions: triggers track the top bid, Realtime notifies each user, an Edge Function closes them. Known bid-integrity gaps.",
       problem:
         "Auction platforms need bidding, automatic closure at the deadline, notifications to the people involved, and payment settlement without exposing privileged database access to the browser.",
@@ -916,6 +919,7 @@ const ALL_PROJECTS: Project[] = [
       summary:
         "A learning build for full-stack auction flows: Postgres triggers that track the highest bid and write notifications sent over private Supabase Realtime channels, RLS, scheduled closure via an Edge Function, and Stripe payments in test mode through a signature-verified webhook. Bid and payment rules are not all enforced on the server yet, as listed under Known limitations.",
       bullets: [
+        "**URL-driven UI:** filters, sorting and pagination in the URL with **nuqs**, with **Suspense** and skeleton loaders.",
         "**Stripe payments:** a signature-verified **Stripe** webhook records payment through a server-only **Supabase** service role; the payment notification fires once.",
         "**Postgres-native workflow:** triggers track the highest bid and write notifications, pushed to each user over **Supabase Realtime**; a scheduled **close-auctions Edge Function** closes due auctions.",
         "**i18n + layering:** **French**, **English**, and **German** via **Lingui**; services behind repository interfaces with **Jest** unit tests in CI.",
@@ -932,10 +936,22 @@ const ALL_PROJECTS: Project[] = [
   },
 ];
 
-/** Every project, without the links to articles held back in production. */
-export const PROJECTS: Project[] = ALL_PROJECTS.map((project) => {
-  const { article, ...links } = project.links;
-  return article && isArticleHrefHeld(article.href)
-    ? { ...project, links }
-    : project;
-});
+/** Display order on the landing page, /projects, About and llms.txt (the CV lists them the same way). */
+const DISPLAY_ORDER = [
+  "labstrail",
+  "bioverify",
+  "forge",
+  "bet2gether",
+  "gavl",
+  "wallet-watcher",
+];
+
+/** Every project, in display order, without the links to articles held back in production. */
+export const PROJECTS: Project[] = [...ALL_PROJECTS]
+  .sort((a, b) => DISPLAY_ORDER.indexOf(a.slug) - DISPLAY_ORDER.indexOf(b.slug))
+  .map((project) => {
+    const { article, ...links } = project.links;
+    return article && isArticleHrefHeld(article.href)
+      ? { ...project, links }
+      : project;
+  });
